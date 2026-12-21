@@ -194,9 +194,9 @@ For each day, I aim to:
 
 ## 🔥 Current Progress
 
-**Day 88/111 ✅**
+**Day 104/111 ✅**
 
-The journey has just started --- **108 days to go!**
+The journey continues --- **7 days to go!**
 
 ## 🙌 Acknowledgements
 

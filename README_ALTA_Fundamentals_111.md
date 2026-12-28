@@ -194,9 +194,9 @@ For each day, I aim to:
 
 ## 🔥 Current Progress
 
-**Day 110/111 ✅**
+**Day 111/111 ✅**
 
-The journey continues --- **1 day to go!**
+Challenge complete! --- **0 days to go!**
 
 ## 🙌 Acknowledgements
 
